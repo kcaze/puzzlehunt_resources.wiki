@@ -5,7 +5,8 @@ Morse code is a variable-length code that encodes letters and numbers as a serie
 
 translates to ``SAMUEL``. Because Morse code is variable-length, the space in between letters is necessary; without spaces, the Morse code cannot be unambiguously deciphered.
 
-
+The following image is a useful resource for decoding Morse code. To read it, start at the top of the tree, and proceed to the right for each dot you see and proceed to the left for each dash you see.
+![](http://www.learnmorsecode.com/pix/learn.gif)
 
 # Examples
 ## Real Examples
