@@ -6,3 +6,7 @@ A common way of encoding information in puzzle hunts is by using binary numbers.
 While binary is the most common form of encoding, ternary (base 3) and hexadecimal (base 16) are also used with reasonably frequency. 3 digit ternary numbers can encode 0 to 26 and should prompt you to try alphanumeric. Hexadecimal is less frequently used in conjunction with alphanumeric. Instead, they are usually either ASCII (2 digits) or a color code (6 digits).
 
 Finally, some puzzles are centered around number bases and involve interpreting numbers in different bases other than base 2, 3, 10, or 16.
+
+# Examples
+## Example 1
+## Example 1
