@@ -1,4 +1,11 @@
 # Description
+Morse code is a variable-length code that encodes letters and numbers as a series of dots and dashes. For example
+
+``... .- -- ..- . .-..``
+
+translates to ``SAMUEL``. Because Morse code is variable-length, the space in between letters is necessary; without spaces, the Morse code cannot be unambiguously deciphered.
+
+
 
 # Examples
 ## Real Examples
