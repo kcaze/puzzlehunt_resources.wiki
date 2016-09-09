@@ -1,1 +1,1 @@
-Welcome to the puzzlehunt_resources wiki!
+Welcome to Herman's puzzle resources. I will be updating this wiki with information on common puzzle hunt codes, puzzle types, solving strategies, and example puzzles.
