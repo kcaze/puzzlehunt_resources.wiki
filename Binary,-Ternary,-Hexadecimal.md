@@ -9,4 +9,5 @@ Finally, some puzzles are centered around number bases and involve interpreting 
 
 # Examples
 ## Example 1
-## Example 1
+## Example 2
+[Oyster Card](http://web.mit.edu/puzzle/www/2014/puzzle/oyster_card/) from the 2014 Mystery Hunt. _Note: this is a Mystery Hunt puzzle, and it is harder / more involved than most puzzles._
