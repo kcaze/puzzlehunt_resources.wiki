@@ -1,12 +1,12 @@
-Welcome to Herman's puzzle resources. I will be updating this wiki with information on common puzzle hunt codes, puzzle types, solving strategies, and example puzzles.
+Welcome to Herman's puzzle resources. I will be updating this wiki with information on common puzzle hunt codes, puzzle types, solving strategies, and example puzzles. There is also more content on my [official puzzle hunt page](https://kcaze.github.io/puzzlehunt_resources/). The content in this wiki will be ported over to the website once I feel I have written a relatively comprehensive set of resources.
 
 TODO:
 * Codes
     * ~~Alphanumeric~~
-    * Different number bases
+    * Different number bases (in progress)
     * ASCII
-    * Morse
-    * Braille
+    * ~~Morse~~
+    * Braille (in progress)
     * Semaphore
     * NATO
     * ASL
