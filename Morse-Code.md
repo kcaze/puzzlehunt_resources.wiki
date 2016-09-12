@@ -1,5 +1,5 @@
 # Description
-Morse code is a variable-length code that encodes letters and numbers as a series of dots and dashes. For example
+[Morse code](https://en.wikipedia.org/wiki/Morse_code) is a variable-length code that encodes letters and numbers as a series of dots and dashes. For example
 
 ``... .- -- ..- . .-..``
 
