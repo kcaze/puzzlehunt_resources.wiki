@@ -9,6 +9,7 @@ Finally, some puzzles are centered around number bases and involve interpreting 
 
 # Examples
 ## Example 1
+[What Time Is It?](https://www.collegepuzzlechallenge.com/Puzzles/ViewPuzzle.ashx?id=1351) from the 2016 Microsoft College Puzzle Challenge.
 ## Example 2
 [Oyster Card](http://web.mit.edu/puzzle/www/2014/puzzle/oyster_card/) from the 2014 Mystery Hunt.
 
