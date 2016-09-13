@@ -3,7 +3,7 @@ Welcome to Herman's puzzle resources. I will be updating this wiki with informat
 TODO:
 * Codes
     * ~~Alphanumeric~~
-    * Different number bases (in progress)
+    * ~~Different number bases~~
     * ASCII
     * ~~Morse~~
     * Braille (in progress)
