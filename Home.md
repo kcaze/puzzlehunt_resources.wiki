@@ -6,7 +6,7 @@ TODO:
     * ~~Different number bases~~
     * ASCII
     * ~~Morse~~
-    * **Braille (in progress)**
+    * ~~Braille (in progress)~~
     * Semaphore
     * NATO
     * ASL
